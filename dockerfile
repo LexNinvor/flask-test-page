@@ -18,5 +18,5 @@ COPY --chown=${USER_ID}:${GROUP_ID} . .
 
 USER ${USERNAME}
 
-ENTRYPOINT ["waitress-serve", "app:app", "--host=0.0.0.0"]
-CMD ["--port=5000"]
+ENTRYPOINT ["waitress-serve"]
+CMD ["--host=0.0.0.0", "--port=5000", "app:app"]

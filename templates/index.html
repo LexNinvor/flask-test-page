@@ -72,6 +72,14 @@
             const emojiElement = document.querySelector('.emoji');
             emojiElement.textContent = emojis[Math.floor(Math.random() * emojis.length)];
         }
+
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('server-time').textContent = now.toLocaleString('ru-RU');
+        }
+        
+        updateTime();
+        setInterval(updateTime, 1000);
     </script>
 </body>
 </html>
